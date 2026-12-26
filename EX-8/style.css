@@ -1,6 +1,7 @@
-/* Feuille de style additionnelle : EX-8/style.css */
-/* Exemple :
-section {
-  border-radius: 12px;
+div p {
+ color: blue;
 }
-*/
+
+div > p {
+ background-color: #fff3cd;
+}
