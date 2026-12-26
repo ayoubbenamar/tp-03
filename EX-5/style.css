@@ -1,0 +1,7 @@
+h2 + p {
+ color: red;
+}
+
+p + p {
+ background-color: #eeeeee;
+}
