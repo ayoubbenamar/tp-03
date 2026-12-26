@@ -1,6 +1,14 @@
-/* Feuille de style additionnelle : EX-9/style.css */
-/* Exemple :
-section {
-  border-radius: 12px;
+a:link { color: blue; text-decoration: none; }
+a:visited { color: purple; }
+a:hover { color: orange; }
+a:active { color: red; }
+
+input:focus {
+ outline: 3px solid #00B0F0;
 }
-*/
+
+div { margin-top: 15px; padding: 10px; }
+
+#news:target {
+ background-color: yellow;
+}
